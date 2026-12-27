@@ -27,10 +27,11 @@ stratified split; training-set median imputation; class-weight balancing;
 | Decision Tree | 0.632 | 0.364 | 1.000 | 0.533 | 0.563 | 7 |
 | Random Forest | 0.947 | 1.000 | 0.750 | 0.857 | 0.624 | 1 |
 
+![Confusion matrices](confusion_matrices.png)
+
 
 ## How to run
-Open `notebook/Inflation_ML_Capstone.ipynb` in Google Colab, upload the four
-files from `data/raw/`, and run all cells.
+Open the notebook in Google Colab, upload the four Excel files, and run all cells.
 
 ## Paper
 See `paper/Inflation_ML_WhitePaper_Palak.pdf`.
