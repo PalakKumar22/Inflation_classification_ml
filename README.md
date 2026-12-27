@@ -32,7 +32,7 @@ stratified split; training-set median imputation; class-weight balancing;
 Open the notebook in Google Colab, upload the four Excel files, and run all cells.
 
 ## Paper
-See White paper.pdf`.
+See White paper.pdf.
 
 ## Limitations
 Small sample, three predictors, averaged cross-section, 5% threshold is a
