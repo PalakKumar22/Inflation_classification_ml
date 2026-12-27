@@ -11,9 +11,7 @@ average inflation over 2012-2025 was high (above 5%) or low?
 
 ## Data
 World Bank World Development Indicators (WDI), accessed 19/12/2026.
-76 countries (17 high-inflation, 59 low-inflation). See `data/DATA_SOURCES.md`.
-Note: the downloaded extract covers only part of the country list, so this is
-not a complete global sample.
+76 countries (17 high-inflation, 59 low-inflation).
 
 ## Methods
 Logistic Regression, Decision Tree, Random Forest (scikit-learn); 75/25
@@ -34,7 +32,7 @@ stratified split; training-set median imputation; class-weight balancing;
 Open the notebook in Google Colab, upload the four Excel files, and run all cells.
 
 ## Paper
-See `paper/Inflation_ML_WhitePaper_Palak.pdf`.
+See White paper.pdf`.
 
 ## Limitations
 Small sample, three predictors, averaged cross-section, 5% threshold is a
@@ -43,3 +41,20 @@ modelling choice, associations not causal effects.
 ## Acknowledgements
 Used Claude (Anthropic) as a coding and writing assistant for debugging and
 drafting. Modelling choices and interpretation are my own.
+
+## Data sources
+
+All data come from the World Bank, World Development Indicators (WDI):
+https://databank.worldbank.org/source/world-development-indicators
+(accessed 19/12/2026).
+
+| Variable | WDI series | Code |
+|---|---|---|
+| Inflation (target) | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG |
+| GDP per capita | [name from your file] | [code from your file] |
+| Trade openness | Trade (% of GDP) | NE.TRD.GNFS.ZS |
+| Unemployment | [name from your file] | [code from your file] |
+
+Period used: average of 2012-2025 for each country.
+Files: the four Excel files are the raw WDI downloads, and final_dataset.csv is the
+cleaned dataset (76 countries) used in the models.
