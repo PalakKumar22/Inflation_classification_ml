@@ -48,13 +48,6 @@ All data come from the World Bank, World Development Indicators (WDI):
 https://databank.worldbank.org/source/world-development-indicators
 (accessed 19/12/2026).
 
-| Variable | WDI series | Code |
-|---|---|---|
-| Inflation (target) | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG |
-| GDP per capita | [name from your file] | [code from your file] |
-| Trade openness | Trade (% of GDP) | NE.TRD.GNFS.ZS |
-| Unemployment | [name from your file] | [code from your file] |
-
 Period used: average of 2012-2025 for each country.
 Files: the four Excel files are the raw WDI downloads, and final_dataset.csv is the
 cleaned dataset (76 countries) used in the models.
